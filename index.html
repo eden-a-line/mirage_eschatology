@@ -4,12 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>신기루종말론</title>
-<style>
-/* 넓은 화면에서 페이지 전체를 비율 그대로 키움 (깃허브 페이지용) */
-@media (min-width: 900px)  { #page { zoom: 1.25; } }
-@media (min-width: 1200px) { #page { zoom: 1.5; } }
-@media (min-width: 1600px) { #page { zoom: 1.8; } }
-</style>
 </head>
 <body style="margin:0;padding:24px 12px;background:#ffffff;">
 <div id="page" style="width:100%;max-width:640px;margin:0 auto;box-sizing:border-box;padding:24px;background-color:#d8efff;background-image:repeating-linear-gradient(0deg,rgba(0,0,255,0.06) 0px,rgba(0,0,255,0.06) 1px,transparent 1px,transparent 3px),repeating-linear-gradient(90deg,rgba(255,255,0,0.06) 0px,rgba(255,255,0,0.06) 2px,transparent 2px,transparent 8px);color:#000000;border:2px solid #0000ff;box-shadow:5px 5px 0px #0000ff,-2px -2px 0px #ffff00;font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif;line-height:1.75;overflow:hidden;">
@@ -61,7 +55,7 @@
             </div>
         </div>
     </div>
- 
+
     <!-- 📖 형질 : 환상(경외·신도) / 시민 -->
     <div style="margin-bottom:20px;border:2px solid #0000ff;background:#ffffff;box-shadow:4px 4px 0px #0000ff;">
         <div style="background:#0000ff;color:#ffff00;padding:5px 10px;font-size:12px;font-weight:800;letter-spacing:0.04em;">📖형질</div>
@@ -106,7 +100,7 @@
             </div>
         </div>
     </div>
- 
+
     <!-- 📖봉사 -->
     <div style="margin-bottom:20px;background:#ffffff;border:2px solid #0000ff;padding:10px 12px;box-shadow:3px 3px 0px #ffff00;">
         <div style="font-size:12px;font-weight:800;color:#000000;margin-bottom:8px;padding-bottom:4px;border-bottom:1px solid #0000ff;transform:translateX(1px);">📖봉사: 권능을 사용하면 불안정해지는 페로몬을 안정시키는 행위</div>
@@ -244,7 +238,7 @@
             <span style="font-weight:800;color:#0000ff;">재앙토벌이 끝난 경외의 경우 과흥분 상태이기 때문에 진정을 위해 대기실에 1~3시간 정도 휴식이 필요하며 어떠한 경우든 신도는 경외와 함께 있을 수 없다. </span>
         </div>
     </div>
- 
+
 <!-- 📘 신기루_작업완료 -->
   <div style="margin-bottom:20px;border:2px solid #0000ff;background:#ffffff;box-shadow:4px 4px 0px #0000ff;">
     <div style="background:#0000ff;color:#ffff00;padding:5px 10px;font-size:12px;font-weight:800;letter-spacing:0.04em;">
@@ -359,6 +353,17 @@
         ░▒▓█ PARADISE_SIGNAL: 100% // MIRAGE_CORE: <span style="color:#000000;background:#ffff00;padding:0 5px;font-weight:900;transform:skewX(-6deg);display:inline-block;text-shadow:1px 0px 0px #ff0000;">COLLAPSING</span> █▓▒░
     </div>
 </div>
+<script>
+/* 화면 폭에 맞춰 페이지 전체를 같은 비율로 확대 (어느 노트북이든 화면 폭의 FILL만큼 채움) */
+var FILL = 0.92;
+function fitPage(){
+  var p = document.getElementById('page');
+  var w = document.documentElement.clientWidth;
+  var z = (w * FILL) / 692;
+  p.style.zoom = z > 1 ? z : 1;
+}
+window.addEventListener('resize', fitPage);
+fitPage();
+</script>
 </body>
 </html>
- 
